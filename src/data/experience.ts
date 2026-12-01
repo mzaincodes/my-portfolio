@@ -1,22 +1,40 @@
 import type { ExperienceItem } from "@/types";
 
 export const experience: readonly ExperienceItem[] = [
+
+  {
+    id: "dmechs",
+    company: "DMechs",
+    role: "Lead Software Engineer",
+    type: "Full-time",
+    location: "Lahore, PK",
+    period: "Sep 2026 — Present",
+    summary:
+      "Leading software projects, managing client communication, architecture, development, and deployment.",
+    achievements: [
+      "Gathered client requirements through direct communication and translated them into technical specifications.",
+      "Designed system architecture, supervised junior developers, and coordinated end-to-end development.",
+      "Owned project delivery, overseeing development, deployment, and successful production releases.",
+    ],
+    stack: ["Next.js", "Node.js", "SQL", "OpenSearch", "n8n", "Docker"],
+    current: true,
+  },
   {
     id: "ebryx",
     company: "Ebryx (Pvt) Ltd",
     role: "Software Engineer",
     type: "Full-time",
     location: "Lahore, PK",
-    period: "Sep 2025 — Present",
+    period: "Sep 2025 — Aug 2026",
     summary:
-      "Building Titan, a SOC alert analysis platform used by more than ten international MSSPs.",
+      "Building Titan, a SOC alert analysis platform serving 10+ international MSSPs.",
     achievements: [
-      "Developed and maintained Titan, a SOC alert analysis platform used by 10+ international MSSPs.",
-      "Built and optimised full stack features with Next.js, Node.js, SQL and OpenSearch, enabling real-time querying of 100k+ alerts per day.",
-      "Implemented case management and workflow automation, cutting manual analyst effort by 70% and shortening threat investigation time.",
+      "Developed and maintained Titan, a SOC alert analysis platform serving 10+ international MSSPs.",
+      "Built full-stack features using Next.js, Node.js, SQL, and OpenSearch, processing 100k+ alerts daily.",
+      "Automated case management and workflows, reducing manual analyst effort by 70%.",
     ],
     stack: ["Next.js", "Node.js", "SQL", "OpenSearch", "n8n", "Docker"],
-    current: true,
+    current: false,
   },
   {
     id: "tecsofiy",
@@ -24,7 +42,7 @@ export const experience: readonly ExperienceItem[] = [
     role: "MERN Stack Developer",
     type: "Full-time",
     location: "Lahore, PK",
-    period: "Oct 2023 — Aug 2025",
+    period: "Sep 2022 — Aug 2025",
     summary:
       "Delivered full stack MERN products end to end, from data model and API layer through to shipped web and mobile clients.",
     achievements: [

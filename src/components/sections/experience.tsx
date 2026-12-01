@@ -47,7 +47,7 @@ export function Experience() {
           />
 
           {experience.map((item, index) => (
-            <TimelineItem key={item.id} item={item} index={index} alignRight={index % 2 === 1} />
+            <TimelineItem key={item.id} item={item} alignRight={index % 2 === 1} />
           ))}
         </ol>
       </div>
@@ -57,11 +57,9 @@ export function Experience() {
 
 function TimelineItem({
   item,
-  index,
   alignRight,
 }: {
   item: ExperienceItem;
-  index: number;
   alignRight: boolean;
 }) {
   return (
@@ -70,11 +68,7 @@ function TimelineItem({
       whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
       viewport={viewportOnce}
       transition={{ duration: 0.6, ease: EASE_OUT }}
-      className={cn(
-        "relative pb-4 pl-7 last:pb-0 lg:pl-0",
-        // Nest each card up into the gap left by the one on the opposite side.
-        index > 0 && "lg:-mt-16",
-      )}
+      className="relative pb-4 pl-7 last:pb-0 lg:pl-0"
     >
       {/* Node on the rail */}
       <span className="absolute top-5 left-0 grid size-4 place-items-center lg:left-1/2 lg:-translate-x-1/2">

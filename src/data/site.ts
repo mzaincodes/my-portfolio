@@ -10,13 +10,13 @@ export const siteConfig = {
   description:
     "Software Engineer with 3 years of experience in full stack development, Python automation and workflow optimisation. I build scalable automation, integrate APIs, and apply AI to improve business processes.",
   url: "https://muhammadzain.dev",
-  email: "mzain4148@gmail.com",
-  phone: "+92 303 4329878",
+  email: "mzain4168@gmail.com",
+  phone: "+92 305 4132647",
   location: "Lahore, Pakistan",
   timezone: "GMT+5",
   availability: "Open to opportunities",
   intro:
-    "Software Engineer with 3+ years of experience in Python automation, backend development, AI/LLM integration, API development, and workflow automation. Skilled in building scalable automation solutions and AI-powered applications.",
+    "Software Engineer with 4+ years of experience in Python automation, backend development, AI/LLM integration, API development, and workflow automation. Skilled in building scalable automation solutions and AI-powered applications.",
   resumeUrl: "/resume.pdf",
   /**
    * Portrait shown in the hero card, served from `public/`. Set to null to fall
