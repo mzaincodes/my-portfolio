@@ -8,7 +8,7 @@ export const siteConfig = {
   role: "Software Engineer",
   tagline: "I build full stack products, automation workflows, and the backends that keep them running.",
   description:
-    "Software Engineer with 3 years of experience in full stack development, Python automation and workflow optimisation. I build scalable automation, integrate APIs, and apply AI to improve business processes.",
+    "Software Engineer with 4.5+ years of experience in full stack development, Python automation and workflow optimisation. I build scalable automation, integrate APIs, and apply AI to improve business processes.",
   url: "https://muhammadzain.dev",
   email: "mzain4168@gmail.com",
   phone: "+92 305 4132647",
