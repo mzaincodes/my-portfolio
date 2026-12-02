@@ -16,7 +16,7 @@ export const siteConfig = {
   timezone: "GMT+5",
   availability: "Open to opportunities",
   intro:
-    "Software Engineer with 4+ years of experience in Python automation, backend development, AI/LLM integration, API development, and workflow automation. Skilled in building scalable automation solutions and AI-powered applications.",
+    "Software Engineer with 4.5+ years of experience in Python automation, backend development, AI/LLM integration, API development, and workflow automation. Skilled in building scalable automation solutions and AI-powered applications.",
   resumeUrl: "/resume.pdf",
   /**
    * Portrait shown in the hero card, served from `public/`. Set to null to fall
